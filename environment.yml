@@ -1,0 +1,11 @@
+name: dsai490_a2
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - tensorflow==2.15.0
+    - numpy==1.26.4
+    - matplotlib==3.8.4

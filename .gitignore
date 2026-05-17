@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Model weights (too large for git)
+model/cvae/weights/*.data*
+model/cvae/weights/*.index
+model/cvae/weights/checkpoint
+model/cgan/weights/*.data*
+model/cgan/weights/*.index
+model/cgan/weights/checkpoint
+model/vae/weights/*.data*
+model/vae/weights/*.index
+model/vae/weights/checkpoint
+model/transformer/weights/*.data*
+model/transformer/weights/*.index
+model/transformer/weights/checkpoint
+
+# Output files (generated at runtime)
+output_*.txt
+loss_curves_all.png
+
+# Data (generated at runtime)
+data/data.txt
+
+# IDE
+.vscode/
+.idea/
+.qodo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Colab checkpoints
+.ipynb_checkpoints/
+
+# Stray directory
+{data,model*/
